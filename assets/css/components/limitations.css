@@ -1,0 +1,151 @@
+.limitations {
+    position: relative;
+    padding-block: 0 96px;
+    /* grid */
+    display: grid;
+    gap: 56px;
+    grid-template-columns: 1fr;
+
+    .info_limitations {
+        position: relative;
+        text-align: center;
+        /* flex */
+        display: flex;
+        gap: 32px;
+        flex-direction: column;
+
+        .title_limitations {
+            line-height: 35px;
+            font-weight: 600;
+            letter-spacing: -0.8px;
+            color: var(--color-blue-900);
+            font-size: var(--font-h-limitations);
+        }
+
+        .description_limitations {
+            line-height: 150%;
+            font-weight: 400;
+            color: var(--color-grey-500);
+            font-size: var(--font-size-paragraph);
+        }
+    }
+
+    .cards_limitations {
+        position: relative;
+        /* grid */
+        display: grid;
+        gap: 16px;
+        grid-template-columns: 1fr;
+
+        .card_limitations {
+            position: relative;
+            padding: 24px;
+            border-radius: 16px;
+            background: var(--color-white);
+            box-shadow: 16px 32px 56px 0 rgba(143, 174, 207, 0.25);
+            /* flex */
+            display: flex;
+            gap: 16px;
+            flex-direction: column;
+
+            .info_title_limitations {
+                display: flex;
+                gap: 16px;
+                align-items: center;
+            }
+
+            .description_card {
+                line-height: 150%;
+                font-weight: 400;
+                color: var(--color-grey-500);
+                font-size: var(--font-size-paragraph);
+            }
+        }
+    }
+}
+
+@media (width >=48rem) {
+    .limitations {
+        .cards_limitations {
+            gap: 24px;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-areas:
+                "gender age"
+                "muscle pregnancy"
+                "race race";
+
+            .gender {
+                grid-area: gender;
+            }
+
+            .age {
+                grid-area: age;
+            }
+
+            .muscle {
+                grid-area: muscle;
+            }
+
+            .pregnancy {
+                grid-area: pregnancy;
+            }
+
+            .race {
+                grid-area: race;
+                left: 50%;
+                grid-column: 1/span 1;
+            }
+        }
+    }
+}
+
+@media (width >=81.25rem) {
+    .limitations {
+        /* flex */
+        display: flex;
+        flex-direction: row;
+
+        .info_limitations {
+            position: absolute;
+            text-align: left;
+            width: 564px;
+            /* flex */
+            gap: 32px;
+
+            .title_limitations {
+                font-size: 3rem;
+            }
+        }
+
+        .cards_limitations {
+            position: relative;
+            right: -100%;
+            transform: translateX(-100%);
+            grid-template-columns: repeat(2, 365px);
+
+            grid-template-areas:
+                "gender gender"
+                "age muscle"
+                "pregnancy race";
+
+            .gender {
+                grid-column: 2/span 1;
+            }
+
+            .age,
+            .muscle {
+                transform: translateX(100px);
+            }
+
+            .pregnancy,
+            .race {
+                transform: translateX(-200px);
+            }
+
+            .race {
+                left: 0%;
+                grid-column: 2/span 1;
+            }
+        }
+    }
+}

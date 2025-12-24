@@ -1,0 +1,23 @@
+:root {
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --color-grey-500: #5E6E85;
+    --color-grey-300: #ACC1DE;
+    --color-blue-900: #253347;
+    --color-blue-500: #345FF6;
+    --color-blue-300: #B3D3F1;
+    --color-blue-100: #E1E7FE;
+    --gradient-1: linear-gradient(81deg, rgba(214, 230, 254, 0) 0%, rgba(214, 230, 254, 1) 100%);
+
+    /* Fonts */
+    --font-site: "Inter", sans-serif;
+    --font-size-header: clamp(3rem, 0rem + 6.25vw, 4rem);
+    --font-size-paragraph: 1rem;
+    --font-size-calculator-title: 1.5rem;
+    --font-size-title-input: 0.875rem;
+    --font-h-services: 1.5rem;
+    --font-h-limitations: 2rem;
+
+    /* Spacing */
+    --padding-block: clamp(2rem, -8.5rem + 21.875vw, 5.5rem);
+}

@@ -1,0 +1,64 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: clip;
+    font-family: var(--font-site);
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+}
+
+button,
+:checked {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background: none;
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+/* Clases generales */
+
+.wrapper {
+    width: clamp(20.5rem, -0.8502rem + 91.0941vw, 42.875rem);
+    margin: 0 auto;
+}
+
+@media (width>=48rem) {
+    .wrapper {
+        width: clamp(42.875rem, -9.7917rem + 109.7222vw, 72.5rem);
+    }
+}
+
+@media (width >=64rem) {
+    .wrapper {
+        width: clamp(60.375rem, 30.1658rem + 47.2019vw, 72.5rem);
+    }
+}
